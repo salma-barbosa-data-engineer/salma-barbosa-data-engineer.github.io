@@ -413,6 +413,28 @@
         demo: "",
       },
       {
+        title: "Carga Full Semanal e Reconciliação (Oracle → BigQuery)",
+        status: "done",
+        description: "Pipeline semanal orientado a metadados que elimina do lake os registros apagados ou alterados na origem que a carga incremental diária não detecta. Baseado em um projeto real em produção, reconstruído com cenário fictício.",
+        title_en: "Weekly Full Load & Reconciliation (Oracle → BigQuery)",
+        description_en: "Metadata-driven weekly pipeline that removes from the lake the source records deleted or silently updated that the daily incremental load cannot detect. Based on a real production project, rebuilt with a fictional scenario.",
+        highlights: [
+          "Mais de 66 milhões de linhas recarregadas todo sábado",
+          "Leitura paralela do Oracle com ORA_HASH no Dataflow (Apache Beam)",
+          "Cloud Workflows dispara o full refresh da Bronze no Dataform por tag",
+          "Nova tabela entra com um único INSERT de metadados",
+        ],
+        highlights_en: [
+          "Over 66 million rows reloaded every Saturday",
+          "Parallel Oracle reads with ORA_HASH on Dataflow (Apache Beam)",
+          "Cloud Workflows triggers a tag-based Bronze full refresh in Dataform",
+          "New tables onboarded with a single metadata INSERT",
+        ],
+        tags: ["GCP", "BigQuery", "Dataflow", "Beam", "Dataform", "Oracle", "Batch"],
+        repo: "https://github.com/salma-barbosa-data-engineer/oracle-bigquery-weekly-full-load",
+        demo: "",
+      },
+      {
         title: "ETL de Dados Públicos com Python",
         status: "planned",
         description: "Extração de uma API pública (ex.: dados abertos do governo), tratamento com Python e carga no BigQuery, com dashboard no Looker Studio.",
