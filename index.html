@@ -435,6 +435,28 @@
         demo: "",
       },
       {
+        title: "Ingestão Orientada a Eventos: Excel → BigQuery",
+        status: "done",
+        description: "Pipeline serverless em produção: quando a área de negócio sobe a planilha semanal no bucket, o Eventarc aciona o Cloud Run, que valida e converte para Parquet, e o Cloud Workflows faz a carga transacional idempotente no BigQuery. Reconstruído com cenário fictício.",
+        title_en: "Event-Driven Ingestion: Excel → BigQuery",
+        description_en: "Serverless pipeline running in production: when the business team uploads its weekly spreadsheet to the bucket, Eventarc triggers Cloud Run, which validates and converts it to Parquet, and Cloud Workflows runs an idempotent transactional load into BigQuery. Rebuilt with a fictional scenario.",
+        highlights: [
+          "Planilha semanal com ~12,8 mil linhas, sem nenhuma etapa manual",
+          "Validação de layout com mapa de aliases e rejeição de linhas sem ano",
+          "Staging isolada por execução e transação BEGIN/COMMIT no BigQuery",
+          "Testes com pytest antes do deploy no Azure DevOps",
+        ],
+        highlights_en: [
+          "Weekly spreadsheet with ~12.8k rows, no manual steps",
+          "Layout validation with an alias map and rejection of rows without a year",
+          "Per-execution staging and BEGIN/COMMIT transaction in BigQuery",
+          "Pytest suite runs before deployment in Azure DevOps",
+        ],
+        tags: ["GCP", "BigQuery", "Cloud Run", "Eventarc", "Python", "Batch"],
+        repo: "https://github.com/salma-barbosa-data-engineer/event-driven-excel-bigquery-pipeline",
+        demo: "",
+      },
+      {
         title: "ETL de Dados Públicos com Python",
         status: "planned",
         description: "Extração de uma API pública (ex.: dados abertos do governo), tratamento com Python e carga no BigQuery, com dashboard no Looker Studio.",
