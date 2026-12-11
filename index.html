@@ -114,7 +114,7 @@
     .facts strong { color: var(--text); }
 
     /* SKILLS */
-    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 16px; }
     .skill-group { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
     .skill-group h3 { font-size: 1rem; margin-bottom: 12px; }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -131,7 +131,7 @@
       background: transparent; color: var(--muted); border: 1px solid var(--border);
     }
     .filter.active, .filter:hover { color: var(--bg); background: var(--accent); border-color: var(--accent); }
-    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; }
     .project {
       background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
       padding: 24px; display: flex; flex-direction: column; transition: 0.2s;
@@ -159,7 +159,7 @@
     .tl-item p { color: var(--muted); font-size: 0.95rem; }
 
     /* CERTIFICAÇÕES */
-    .certs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .certs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px; }
     .cert { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
     .cert h3 { font-size: 1rem; margin-bottom: 4px; }
     .cert p { color: var(--muted); font-size: 0.9rem; }
