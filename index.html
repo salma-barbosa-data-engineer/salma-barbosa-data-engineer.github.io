@@ -476,6 +476,28 @@
         demo: "",
       },
       {
+        title: "Pipeline Medalhão Local com dbt + DuckDB",
+        status: "done",
+        description: "Pipeline de ponta a ponta que roda 100% local: Postgres em Docker como sistema de origem, ingestão em Python para um data warehouse DuckDB e transformações em dbt nas camadas bronze, silver e gold. Dados públicos de e-commerce (Olist) em cenário fictício.",
+        title_en: "Local Medallion Pipeline with dbt + DuckDB",
+        description_en: "End-to-end pipeline that runs 100% locally: Postgres in Docker as the source system, Python ingestion into a DuckDB data warehouse and dbt transformations across bronze, silver and gold layers. Public e-commerce data (Olist) in a fictional scenario.",
+        highlights: [
+          "~100 mil pedidos e mais de 1 milhão de linhas ingeridas da origem",
+          "10 modelos dbt e 29 testes de qualidade (unique, relationships, testes singulares)",
+          "Fato de pedidos e dimensão de clientes prontos para análise",
+          "Ambiente reproduzível com uv, Docker Compose e Makefile; SQL padronizado com SQLFluff",
+        ],
+        highlights_en: [
+          "~100k orders and over 1 million rows ingested from the source",
+          "10 dbt models and 29 data quality tests (unique, relationships, singular tests)",
+          "Orders fact and customers dimension ready for analysis",
+          "Reproducible setup with uv, Docker Compose and Makefile; SQL linted with SQLFluff",
+        ],
+        tags: ["dbt", "DuckDB", "PostgreSQL", "Docker", "Python", "Batch"],
+        repo: "https://github.com/salma-barbosa-data-engineer/nexcommerce-dbt-duckdb",
+        demo: "",
+      },
+      {
         title: "ETL de Dados Públicos com Python",
         status: "planned",
         description: "Extração de uma API pública (ex.: dados abertos do governo), tratamento com Python e carga no BigQuery, com dashboard no Looker Studio.",
